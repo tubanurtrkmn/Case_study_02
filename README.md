@@ -1,29 +1,9 @@
-# Enerji Perakende Veri Analizi — Case Study
-
-**Ahmet Çalık Vakfı İleri Veri Analitiği Eğitimi**
-Hazırlayan: Çalık Enerji — Yapay Zeka ve Model Mühendisliği Ekibi
-
+## veri dosyasnı büyüklüğü nedeniyle githuba ekleneyemedim.Dosya çalıştırılmadan önce eklenmelidir
 ## Senaryo
 
 Amasya ilindeki 3 ilçenin (Hamamözü, Gümüşhacıköy, Göynücek) elektrik tüketim ve
 ödeme verilerini analiz ederek müşteri davranışlarını anlama çalışması. Veri seti
 2023-2025 arası ~2.74M kayıt içerir (Tahsilat, Tahsilat 1, Tahakkuk × 3 ilçe).
-
-## Repo Yapısı
-
-```
-case_study_02/
-├── README.md
-├── data/
-│   └── elektrik_veri.xlsx          # 5 sayfa: Tahsilat, Tahsilat 1, Tahakkuk, Tahakkuk 1, Tahakkuk 2
-├── notebooks/
-│   ├── notebook_01_veri_kesfi.ipynb        # Veri yükleme, tanımlayıcı istatistik, veri kalitesi
-│   ├── notebook_02_gorsellestirme.ipynb    # Görselleştirmeler, subplotlar, karşılaştırmalı grafikler
-│   └── notebook_03_veri_hikayesi.ipynb     # Açık uçlu analiz, storytelling, iş önerileri
-├── outputs/
-│   └── figures/                    # Notebook'larda üretilen tüm grafikler (.png)
-└── requirements.txt
-```
 
 ## Notebook Özetleri
 
