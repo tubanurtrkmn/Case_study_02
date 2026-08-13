@@ -1,4 +1,4 @@
-## veri dosyasnı büyüklüğü nedeniyle githuba ekleneyemedim.Dosya çalıştırılmadan önce eklenmelidir
+## veri dosyasnı büyüklüğü nedeniyle githuba ekleyemedim.Dosya çalıştırılmadan önce eklenmelidir
 ## Senaryo
 
 Amasya ilindeki 3 ilçenin (Hamamözü, Gümüşhacıköy, Göynücek) elektrik tüketim ve
